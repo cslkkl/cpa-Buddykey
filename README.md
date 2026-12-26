@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/brand/icon.png" alt="BuddyKey 徽章" width="96" height="96">
+</p>
+
 <h1 align="center">BuddyKey</h1>
 
 <p align="center">
@@ -8,6 +12,10 @@
   <img alt="Node" src="https://img.shields.io/badge/node-%E2%89%A520-3c873a">
   <img alt="Deps" src="https://img.shields.io/badge/dependencies-0-0071e3">
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/license-MIT-000000"></a>
+</p>
+
+<p align="center">
+  <img src="docs/brand/hero.webp" alt="BuddyKey — 一把钥匙打开多账号积分池（意象插画）" width="100%">
 </p>
 
 ## 它解决什么
