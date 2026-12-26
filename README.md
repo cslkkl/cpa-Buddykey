@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/brand/icon.png" alt="cpa-Buddykey — 芥末黄积分币上的小钥匙" width="96" height="96">
+</p>
+
 <h1 align="center">BuddyKey</h1>
 
 <p align="center">
